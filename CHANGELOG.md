@@ -1,3 +1,9 @@
+# Knowledge Island Home 1.0.1
+
+Lowered the minimum Obsidian desktop app version to 1.8.10. Activate the selected tab when reopening Home or today’s journal on older desktop versions.
+
+最低版本调整为 Obsidian 桌面端 1.8.10。修复在旧版中再次打开首页或今日日记时未切换到对应标签页的问题。
+
 # Knowledge Island Home 1.0.0
 
 Organize notes and folders on a seasonal home page. Pick one of three layouts, assign animal companions, revisit older notes through Island mail, and append thoughts to your journal.

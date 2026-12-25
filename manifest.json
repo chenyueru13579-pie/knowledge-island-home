@@ -1,8 +1,8 @@
 {
   "id": "knowledge-island-home",
   "name": "Knowledge Island Home",
-  "version": "1.0.0",
-  "minAppVersion": "1.16.2",
+  "version": "1.0.1",
+  "minAppVersion": "1.8.10",
   "description": "Browse folders, revisit notes and write daily entries from a customizable island home with animal companions.",
   "author": "cyr",
   "isDesktopOnly": true

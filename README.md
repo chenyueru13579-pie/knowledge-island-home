@@ -2,7 +2,7 @@
 
 # Knowledge Island Home
 
-[简体中文](README.zh-CN.md) · Obsidian desktop 1.16.2+ · cyr
+[简体中文](README.zh-CN.md) · Obsidian desktop 1.8.10+ · cyr
 
 I blame *Animal Crossing* for the fact that my Obsidian folders now have residents.
 
@@ -45,7 +45,7 @@ Download `main.js`, `styles.css` and `manifest.json` from the [latest release](h
 
 The plugin works locally. It indexes paths and dates, stores preferences and companion progress in plugin data, and reads note text for features such as optional mail previews. Journal and capture actions write Markdown files. Check the journal folder and template before writing. Vault sync can also sync plugin data.
 
-Desktop only. Tested on macOS with Obsidian 1.16.2. Screenshots use fictional notes and a browser rendering of the plugin. The Obsidian theme may affect appearance.
+Desktop only. Tested on macOS with Obsidian 1.8.10 and 1.16.2. Screenshots use fictional notes and a browser rendering of the plugin. The Obsidian theme may affect appearance.
 
 ## Source
 

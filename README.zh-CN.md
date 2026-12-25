@@ -2,7 +2,7 @@
 
 # 知识小岛 · Knowledge Island Home
 
-[English](README.md) · Obsidian 桌面端 1.16.2+ · cyr
+[English](README.md) · Obsidian 桌面端 1.8.10+ · cyr
 
 动森玩多了，我给 Obsidian 里的文件夹也安排了岛民。
 
@@ -51,7 +51,7 @@
 
 插件在本地索引路径与时间，把偏好、来信记录和伙伴进度保存在插件数据中。部分功能会读取笔记正文，例如来信摘录。收集和日记操作会写入 Markdown 文件，请先核对日记目录和模板。库同步服务也可能同步插件数据。
 
-已在 macOS 的 Obsidian 1.16.2 桌面端测试。此版本仅支持桌面端。截图由浏览器加载插件界面和虚构笔记生成，主题可能影响实际外观。
+已在 macOS 的 Obsidian 1.8.10 和 1.16.2 桌面端测试。此版本仅支持桌面端。截图由浏览器加载插件界面和虚构笔记生成，主题可能影响实际外观。
 
 源码使用原生 JavaScript 和 CSS，无需构建。可执行 `node --check main.js` 检查语法。执行 `node test.cjs` 运行回归测试。
 

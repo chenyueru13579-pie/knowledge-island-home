@@ -654,7 +654,7 @@ function writeJournal(p,text='',date=window.moment()){
 async function openJournal(p,date=window.moment()){
  const f=await writeJournal(p,'',date),w=p.app.workspace
  const existing=w.getLeavesOfType('markdown').find(l=>l.view.file===f)
- if(existing)return w.revealLeaf(existing)
+ if(existing){await w.revealLeaf(existing);if(w.activeLeaf!==existing)w.setActiveLeaf(existing);return}
  return w.getLeaf('tab').openFile(f)
 }
 function jot(p){
@@ -1174,7 +1174,7 @@ class Island extends Plugin{
   const w=this.app.workspace
   let l=w.getLeavesOfType(TYPE)[0]
   if(!l){l=w.getLeaf('tab');await l.setViewState({type:TYPE,active:true})}
-  await w.revealLeaf(l);this.refresh();if(!this.s.welcomed)welcome(this)
+  await w.revealLeaf(l);if(w.activeLeaf!==l)w.setActiveLeaf(l);this.refresh();if(!this.s.welcomed)welcome(this)
  }
  go(path){
   const f=this.app.vault.getAbstractFileByPath(path)
