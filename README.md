@@ -12,11 +12,9 @@ All I wanted was a home page with shortcuts to the projects I was working on. So
 
 ![A winter evening on the island, with six companions looking after six folders](./media/en.png)
 
-## The dog can stick out its tongue now
+## Who gets the reading folder?
 
-In the first version, all twelve animals blinked. I tried giving a few of them a little head tilt, but their necks started flickering. For a while I figured I could live with the blinking.
-
-Apparently I couldn't. Hover over the dog to see where I landed. Then try the cat.
+I'd give it to the owl, but the cat looks like it has opinions about my books. Hover over the portraits to see how each animal greets you.
 
 ![Visiting the fox in the companion cottage](./media/enroom.png)
 
